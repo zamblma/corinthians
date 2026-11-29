@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T00:23:50.493Z",
+  "lastUpdated": "2026-11-29T08:33:32.384Z",
   "corinthiansMatches": [
     {
       "round": 1,
@@ -970,8 +970,8 @@
           "wins": 15,
           "draws": 12,
           "losses": 10,
-          "goalsFor": 51,
-          "goalsAgainst": 46,
+          "goalsFor": 52,
+          "goalsAgainst": 47,
           "goalDiff": 5,
           "pct": 51,
           "zone": 2,
@@ -1098,8 +1098,8 @@
           "wins": 11,
           "draws": 10,
           "losses": 16,
-          "goalsFor": 47,
-          "goalsAgainst": 59,
+          "goalsFor": 48,
+          "goalsAgainst": 60,
           "goalDiff": -12,
           "pct": 38,
           "zone": 0,
